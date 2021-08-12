@@ -11,7 +11,7 @@ This is a collector page for all D&D races
 * [Human](https://github.com/KelvinDnD/Codmeria/wiki/Humans)
 
 **Divine offspring**
-* Aasimar (celestial people)
+* [Aasimar](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Aasimar) (celestial people)
 * Tiefling
 
 **Chimeras**
