@@ -8,7 +8,7 @@ This is a collector page for all D&D races
 * Half-Elf
 * Half-Orc
 * Halfling
-* Human
+* 
 
 **Divine offspring**
 * Aasimar (celestial people)
