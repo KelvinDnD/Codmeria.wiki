@@ -1,3 +1,3 @@
 Welcome to the Codmeria wiki!
 
-[orc](Races Orc)
+[orc](https://github.com/KelvinDnD/Codmeria/wiki/Races-Orc)
