@@ -1,1 +1,37 @@
 This is a collector page for all D&D races
+**Common**
+* Dragonborn
+* Dwarf
+* Elf
+* Gnome
+* Half-Elf
+* Half-Orc
+* Halfling
+* Human
+**Divine offspring**
+* Aasimar (celestial people)
+* Tiefling
+**Chimeras**
+* Aarakocra (bird people)
+* Kenku (cursed bird people)
+* Locathah (dog people)
+* Tabaxi (cat people)
+* Tortle (turtle people)
+* Triton (fish people)
+**Beastials**
+* Centaur
+* Grung (frog people)
+* Lizardfolk
+* Minotaur
+* Yuan-Ti Pureblood (snake people)
+**Goblinoids**
+* Bugbear (feral big goblins)
+* Goblin
+* Hobgoblin
+**Giants**
+* Goliath (giants)
+* Firbolg (nature giants)
+**Other**
+* Genasi (elementals)
+* Kobold
+* Orc
