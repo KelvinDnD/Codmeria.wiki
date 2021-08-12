@@ -6,7 +6,7 @@ Brought to the isles by the dragonborn? perhaps?
 
 ## Desert Dwarf
 
-Inspiration language: Hausa
+Language inspiration : Hausa
 
 ## Shogun/Isle Dwarf
 
