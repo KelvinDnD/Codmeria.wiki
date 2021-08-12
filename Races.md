@@ -1,0 +1,1 @@
+This is a collector page for all D&D races
