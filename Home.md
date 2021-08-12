@@ -1,3 +1,3 @@
 Welcome to the Codmeria wiki!
 
-[Races Orc](orc)
+[orc](Races Orc)
