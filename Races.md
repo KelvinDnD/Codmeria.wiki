@@ -41,4 +41,4 @@ This is a collector page for all D&D races
 **Other**
 * Genasi (elementals)
 * Kobold
-* Orc
+* [Orc](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Orc)
