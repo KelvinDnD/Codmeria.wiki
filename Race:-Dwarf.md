@@ -4,8 +4,8 @@ Brought to the isles by the dragonborn? perhaps?
 
 # Subraces
 
-## Desert dwarf
+## Desert Dwarf
 
-## shogun dwarf
+## Shogun/Isle Dwarf
 
-## other dwarf
+## Other Dwarf
