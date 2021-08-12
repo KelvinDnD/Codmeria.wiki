@@ -1,0 +1,1 @@
+Aasimar are born from random people that are granted divine powers. Aasimar can't have children and thus rely on finding or taking Aasimar away from others (could be Jedi like, could be slave like)
