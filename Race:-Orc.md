@@ -4,7 +4,7 @@ The Ancient race
 # Subraces
 
 ## Thandu
-Cultural inspiration: Japanese
+Cultural inspiration: Gujarti / Japanese
 
 Language inspiration: Gujarati
 
@@ -14,7 +14,7 @@ Can be found in: unnamed desert
 Cold desert orcs.
 
 ## Garama
-Cultural inspiration: Japanese
+Cultural inspiration: Gujarti / Japanese
 
 Language inspiration: Gujarati
 
