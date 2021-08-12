@@ -2,7 +2,7 @@ This is a collector page for all D&D races
 
 **Common**
 * Dragonborn
-* Dwarf
+* [Dwarf](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Dwarf)
 * Elf
 * Gnome
 * Half-Elf
