@@ -4,7 +4,24 @@ The Ancient race
 # Subraces
 
 ## Thandu
-Cold desert orcs. Language inspiration: gujarati
+Cultural inspiration:
+
+Language inspiration: Gujarati
+
+Can be found in: unnamed desert
+
+### Description
+Cold desert orcs.
 
 ## Garama
-Hot desert orcs. Language inspiration: gujarati
+Cultural inspiration:
+
+Language inspiration: Gujarati
+
+Can be found in: unnamed desert
+
+### Description
+Hot desert orcs.
+
+???
+![Orcs?](https://cdna.artstation.com/p/assets/images/images/007/734/796/large/rafael-ouano-fujin-and-raijin.jpg?1508169385)
