@@ -1,1 +1,1 @@
-Humans were first created in the great forge of Khal maraa in 312 AE. This is wildly regarded as misstep. 
+Humans 
