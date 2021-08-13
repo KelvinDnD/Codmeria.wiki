@@ -2,7 +2,7 @@
 
 ## Wood elves
 
-### Gwerin
+### Gweryn
 Language inspiration: Welsh
 
 Cultural inspiration: 
