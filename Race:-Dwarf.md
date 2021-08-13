@@ -11,3 +11,13 @@ Language inspiration : Hausa
 ## Shogun/Isle Dwarf
 
 ## Other Dwarf
+
+# History
+
+## Emergence
+
+## The Draught
+
+## Exodus
+
+## Renaissance
