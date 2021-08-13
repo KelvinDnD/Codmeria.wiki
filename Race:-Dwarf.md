@@ -6,6 +6,10 @@ Brought to the isles by the dragonborn? perhaps?
 
 ## Desert Dwarf
 
+### West-Yabari
+
+### East-Yabari
+
 Language inspiration : Hausa
 
 ## Shogun/Isle Dwarf
