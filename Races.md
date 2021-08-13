@@ -8,7 +8,7 @@ This is a collector page for all D&D races
 * Half-Elf
 * Half-Orc
 * Halfling
-* [Human](https://github.com/KelvinDnD/Codmeria/wiki/Humans)
+* [Human](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Human)
 
 **Divine offspring**
 * [Aasimar](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Aasimar) (celestial people)
