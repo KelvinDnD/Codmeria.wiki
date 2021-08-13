@@ -4,6 +4,7 @@ Humans
 
 ## Kasarian
 Language inspiration: Chinese
+
 Cultural inspiration: Chinese / American (Mississippi)?
 
 ### Dàhǎi [great seas]
