@@ -25,3 +25,12 @@ Hot desert orcs.
 
 ???
 ![Orcs?](https://cdna.artstation.com/p/assets/images/images/007/734/796/large/rafael-ouano-fujin-and-raijin.jpg?1508169385)
+
+# History
+
+## Emergence
+
+## Gulama Yuddha
+The Slave War
+
+## The Thandu - Garama Split
