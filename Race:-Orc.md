@@ -4,7 +4,7 @@ The Ancient race
 # Subraces
 
 ## Thandu
-Cultural inspiration: Gujarti / Japanese
+Cultural inspiration: Gujarati / Japanese
 
 Language inspiration: Gujarati
 
