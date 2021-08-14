@@ -20,7 +20,7 @@ Language inspiration : Hausa
 
 ## Emergence
 
-The first dwarves came from the [Hamada mai Zurfi](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarrian-Desert) [The Deep Desert], where they settled the _Kabari Duwatzar_ [the Tomb Mountains] . In the barren mountains they made a kingdom of many holds and an underground roadway to traverse the inhospitable land which they called home. 
+The first dwarves came from the [Hamada mai Zurfi](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarrian-Desert) [The Deep Desert], where they settled the [Kabari Duwatzar](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Kasarranian-Plateau) [the Tomb Mountains] . In the barren mountains they made a kingdom of many holds and an underground roadway to traverse the inhospitable land which they called home. 
 
 ## Doguwar Fari [The Draught]
 
