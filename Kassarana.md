@@ -1,1 +1,0 @@
-Kassarana is a continent
