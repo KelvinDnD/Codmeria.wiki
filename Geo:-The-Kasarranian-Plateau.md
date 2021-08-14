@@ -3,7 +3,7 @@
 
 
 # Different languages
-* **Kasarranian Dwarvish**: Kabari Duwatzar [The Deep Desert]
+* **Yabari Dwarvish**: Kabari Duwatzar [The Deep Desert]
 * **Thandu Orc**:
 * **Garama Orc**:
 * **Kasarrian Human**: 
