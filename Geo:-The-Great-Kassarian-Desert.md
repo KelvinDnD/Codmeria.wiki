@@ -3,7 +3,7 @@
 * Big desert in Kasarrana
 
 # Different languages
-* Kasarranian Dwarvish: 
-* Thandu Orc:
-* Garama Orc:
-* Kasarrian Human: 
+* **Kasarranian Dwarvish**: Hamada mai Zurfi
+* **Thandu Orc**:
+* **Garama Orc**:
+* **Kasarrian Human**: 
