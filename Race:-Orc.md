@@ -2,7 +2,7 @@ The Ancient race
 
 
 # Subraces
-
+<a href="url"><img src="https://cdna.artstation.com/p/assets/images/images/007/734/796/large/rafael-ouano-fujin-and-raijin.jpg?1508169385" align="right" height="50%" width="50%" ></a>
 ## Thandu
 Cultural inspiration: Gujarati / Japanese
 
@@ -24,7 +24,7 @@ Can be found in: unnamed desert
 Hot desert orcs.
 
 ???
-![Orcs?](https://cdna.artstation.com/p/assets/images/images/007/734/796/large/rafael-ouano-fujin-and-raijin.jpg?1508169385)
+
 
 # History
 
