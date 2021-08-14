@@ -1,2 +1,2 @@
-Races
-Places
+* Races
+* Places
