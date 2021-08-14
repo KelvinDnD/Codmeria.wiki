@@ -4,7 +4,7 @@ The Kasarranian Plateau is a mountain range in the north of the continent of Kas
 
 # Different languages
 * **Yabari Dwarvish**: Kabari Duwatzar [The Tomb Mountains]
-* **Kasarrana Orc**:  
+* **Kasarrana Orc**:  Slevarani Kabara [Slaver's Grave]
 * **Kasarrian Human**: 
 
 # Mountains in the Range
