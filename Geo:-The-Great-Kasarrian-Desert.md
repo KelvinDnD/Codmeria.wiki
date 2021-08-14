@@ -4,6 +4,5 @@ A large desert in the northern center of Kasarrana. At the same time as being a 
 
 # Different languages
 * **Kasarranian Dwarvish**: Hamada mai Zurfi [The Deep Desert]
-* **Thandu Orc**:
-* **Garama Orc**:
+* **Kasarrana Orc**
 * **Kasarrian Human**: 
