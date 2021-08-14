@@ -1,5 +1,5 @@
 Central hub for all places in the world of Codmeria.
 
 # Continents
-* _Kasarrana_
+* [Kasarrana](https://github.com/KelvinDnD/Codmeria/wiki/Kasarrana)
 * 
