@@ -3,7 +3,7 @@
 
 
 # Different languages
-* **Kasarranian Dwarvish**: Hamada mai Zurfi [The Deep Desert]
+* **Kasarranian Dwarvish**: Kabari Duwatzar [The Deep Desert]
 * **Thandu Orc**:
 * **Garama Orc**:
 * **Kasarrian Human**: 
