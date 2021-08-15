@@ -14,3 +14,6 @@ Iets van rituelen tussen wood elves en grung die leiden tot sea elves?
 
 ## High elves
 Language inspiration: Greek
+
+### Makriá (Colonial elves)
+
