@@ -2,7 +2,7 @@ Humans
 
 # Subraces
 
-## Kasarrian
+## [Kasarrian ](https://github.com/KelvinDnD/Codmeria/wiki/Subrace:-Kasarrian-humans)
 Language inspiration: Chinese
 
 Cultural inspiration: Chinese / American (Mississippi)
