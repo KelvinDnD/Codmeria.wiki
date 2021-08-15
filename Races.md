@@ -4,7 +4,7 @@ This is a collector page for all D&D races
 * Dragonborn
 * [Dwarf](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Dwarf)
 * [Elf](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Elf)
-* Gnome
+* [Gnome](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Gnome)
 * Half-Elf
 * Half-Orc
 * Halfling
