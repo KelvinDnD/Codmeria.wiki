@@ -10,7 +10,7 @@ Cultural inspiration: Gujarati / Japanese
 
 Language inspiration: Gujarati
 
-Can be found in: unnamed desert
+Can be found in: [unnamed desert](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarranian-Desert)
 
 ### Description
 Cold desert orcs.
@@ -20,8 +20,7 @@ Cultural inspiration: Gujarti / Japanese
 
 Language inspiration: Gujarati
 
-Can be found in: unnamed desert
-
+Can be found in: [unnamed desert](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarranian-Desert)
 ### Description
 Hot desert orcs.
 
