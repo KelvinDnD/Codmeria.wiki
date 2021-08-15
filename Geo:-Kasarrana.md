@@ -6,7 +6,7 @@ Kasarrana is a continent
 # Countries
 * 
 # Geographic features
-* [The Great Kasarranian Desert](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarrian-Desert)
+* [The Great Kasarranian Desert](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarranian-Desert)
 * [The Kasarranian Plateau](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Kasarranian-Plateau)
 * [The Great Kasarranian Deep](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kassaranian-Deep)
 ## Rivers
