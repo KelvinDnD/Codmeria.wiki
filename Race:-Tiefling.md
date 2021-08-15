@@ -1,7 +1,7 @@
 # Cultures
 
 ## Betler (Beggar)
-Language inspiration: Local language (maybe 
+Language inspiration: Yiddish
 
 
 ## Hırsız (Thief)
