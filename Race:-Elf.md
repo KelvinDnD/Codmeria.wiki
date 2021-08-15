@@ -11,3 +11,6 @@ Live in the rainy forests near the [deep desert]. They have symbiotic relation w
 
 ## Sea elves
 Iets van rituelen tussen wood elves en grung die leiden tot sea elves?
+
+## High elves
+Language inspiration: Greek
