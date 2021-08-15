@@ -24,7 +24,7 @@ This is a collector page for all D&D races
 
 **Beastials**
 * Centaur
-* Grung (frog people)
+* [Grung](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Grung) (frog people)
 * Lizardfolk
 * Minotaur
 * Yuan-Ti Pureblood (snake people)
