@@ -12,7 +12,7 @@ This is a collector page for all D&D races
 
 **Divine offspring**
 * [Aasimar](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Aasimar) (celestial people)
-* Tiefling
+* [Tiefling](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Tiefling)
 
 **Chimeras**
 * Aarakocra (bird people)
