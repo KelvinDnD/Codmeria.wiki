@@ -2,7 +2,7 @@
 
 ## Wood elves
 
-### Gweryn (green folk)
+### Gweryn (folk)
 Language inspiration: Welsh
 
 Cultural inspiration: 
