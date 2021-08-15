@@ -1,1 +1,1 @@
-## Skaperen (creator)
+## Skapere (creator)
