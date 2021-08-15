@@ -2,7 +2,7 @@ Humans
 
 # Subraces
 
-## Kasarian
+## Kasarrian
 Language inspiration: Chinese
 
 Cultural inspiration: Chinese / American (Mississippi)
