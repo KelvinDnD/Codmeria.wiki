@@ -14,5 +14,7 @@ Kasarrana is a continent
 * [Kasarranian Southern Steppe](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Kasarranian-Southern-Steppe)
 * [Kasarranian North Western Bay](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Kasarranian-North-Western-Bay)
 * [Kasarranian Northern Peninsula](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Kasarrana-Northern-Peninsula)
+* [Kasarranian Eastern Peninsula](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Kasarrana-Eastern-Peninsula)
+* 
 
 ## Rivers
