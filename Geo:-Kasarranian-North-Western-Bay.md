@@ -3,4 +3,6 @@
 # Description
 
 # Languages
-* 
+* **Yabari Dwarvish**: 
+* **Kasarrana Orc**
+* **Kasarrian Human**: 
