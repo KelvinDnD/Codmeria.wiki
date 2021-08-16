@@ -6,3 +6,4 @@
 * **Yabari Dwarvish**: 
 * **Kasarrana Orc**
 * **Kasarrian Human**: 
+* **Gweryn Elvish**
