@@ -4,5 +4,5 @@
 The vast grasslands in the south of the Kasarranian continent are a very hilly and harsh area. The temperature here is variable, but very well manageable, but the land itself is hard to manoeuvre through. 
 
 # Languages
-Kasarrian human: Lǜ hǎi [The Green Sea]
+* Kasarrian human: Lǜ hǎi [The Green Sea]
 
