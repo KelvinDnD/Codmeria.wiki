@@ -5,7 +5,7 @@ Sea venturing humans of the Kasarran continent.
 # Cǎoyuán [steppe]
 Steppe humans that spent most of their time herding animals or fighting the Thandu and Garama orcs.
 ## Inhabited Areas
-* The Lands of the Riverlords: Minority
+* [The lands of the Riverlords](https://github.com/KelvinDnD/Codmeria/wiki/Land:-Lands-of-the-Riverlords): Minority
 
 # Dàhú [great lake]
 
@@ -14,7 +14,7 @@ Steppe humans that spent most of their time herding animals or fighting the Than
 # Sānjiǎozhōu [delta]
 
 ## Inhabited Areas
-* The Lands of the Riverlords: Majority
+* [The lands of the Riverlords](https://github.com/KelvinDnD/Codmeria/wiki/Land:-Lands-of-the-Riverlords): Majority
 
 # Zhōngjiān [middle]
 
