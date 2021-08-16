@@ -11,4 +11,5 @@ Kasarrana is a continent
 * [The Kasarranian Plateau](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Kasarranian-Plateau)
 * [The Great Kasarranian Deep](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kassaranian-Deep)
 * [Tafkin Baki Aquifer](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Tafkin-Baki-Aquifer)
+* [Kasarranian Southern Steppe](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-Kasarranian-Southern-Steppe)
 ## Rivers
