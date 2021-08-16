@@ -11,4 +11,4 @@ Language inspiration: Turkish
 The Hırsız inhabit the former Dwarven hold in the desert of Kasarrana. 
 
 # Inhabited areas
-* Sissizlik: Majority
+* [Sessizlik](https://github.com/KelvinDnD/Codmeria/wiki/Land:-Sessizlik): Majority
