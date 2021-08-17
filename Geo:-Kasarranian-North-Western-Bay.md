@@ -4,6 +4,6 @@
 The Kasarranian North Western bay is a large braken bay. It is dominated by the Masifar Zaytunin [Straight of Zaytunin], which is its narrow entrance. 
 
 # Languages
-* **Yabari Dwarvish**: Masifar Zaytunin
+* **Yabari Dwarvish**: 
 * **Kasarrana Orc**
 * **Kasarrian Human**: 
