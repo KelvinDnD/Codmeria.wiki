@@ -43,7 +43,7 @@ weer veranderen
 illusies (denk aan schelp geluid)
 Onderwater
 
-##Copper
+## Copper
 Acid, slowing breath, change shape
 Pranksters en grappenmakers (tasha’s hideous laughter?)
 Houden van wit, goede grappen en raadsels (houden van bards)
