@@ -22,7 +22,7 @@ Kasarrana is a continent
 * The City-state of Cypethum
 * The City-state of Amsaporysa
 * The Kingdom of Dorogia
-* The Kingdom of Aga
+* [The Kingdom of Aga](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-Kingdom-of-Aga)
 * [The Kingdom of Mhidia ](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-Kingdom-of-Mhidia)
 
 
