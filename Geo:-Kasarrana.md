@@ -20,8 +20,7 @@ Kasarrana is a continent
 * The Council of Dilynianth
 * The City-state of Pacrazus
 * The City-state of Cypethum
-* The City-state of Amsaporysa
-* The Kingdom of Dorogia
+* [The City state of Amsaporysa](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-City-state-of-Amsaporysa)* [The Kingdom of Dorogia](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-Kingdom-of-Dorogia)
 * [The Kingdom of Aga](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-Kingdom-of-Aga)
 * [The Kingdom of Mhidia ](https://github.com/KelvinDnD/Codmeria/wiki/Land:-The-Kingdom-of-Mhidia)
 
