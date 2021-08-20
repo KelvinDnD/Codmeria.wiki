@@ -7,6 +7,25 @@ Kasarrana is a continent
 # Countries
 * [Sessizlik](https://github.com/KelvinDnD/Codmeria/wiki/Land:-Sessizlik)
 * [The lands of the Riverlords](https://github.com/KelvinDnD/Codmeria/wiki/Land:-Lands-of-the-Riverlords)
+* The Shǒuwèi Junta
+* The Khanate of Zhan
+* The Principality of Yonhual
+* The Principality of Yonhuan
+* The Kingdom of Xiding
+* The Republic of Heidin
+* The Republic of Gaozhou
+* The Republic of Qianhou
+* The Oligarchy of Myrige
+* The united hordes of Eketa
+* The Council of Dilynianth
+* The City-state of Pacrazus
+* The City-state of Cypethum
+* The City-state of Amsaporysa
+* The Kingdom of Dorogia
+* The Kingdom of Aga
+* The Kingdom of Mhidia
+
+
 # Geographic features
 * [The Great Kasarranian Desert](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Great-Kasarranian-Desert)
 * [The Kasarranian Plateau](https://github.com/KelvinDnD/Codmeria/wiki/Geo:-The-Kasarranian-Plateau)
