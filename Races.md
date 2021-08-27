@@ -17,10 +17,10 @@ This is a collector page for all D&D races
 **Chimeras**
 * Aarakocra (bird people)
 * Kenku (cursed bird people)
-* Locathah (dog people)
+* Locathah (fish people)
 * Tabaxi (cat people)
 * Tortle (turtle people)
-* Triton (fish people)
+* Triton (other fish people)
 
 **Beastials**
 * Centaur
