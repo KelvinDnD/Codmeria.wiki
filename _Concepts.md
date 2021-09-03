@@ -27,3 +27,8 @@ Mongolian als taal?
 * Silver -> Möngö (мөнгө)
 * White -> Tsagaan (цагаан)
 
+# Human anti undead civ
+ inspo slavic totems, with wide open mouths for a burning oil feeding system. 
+![](https://lh3.googleusercontent.com/proxy/dIi22pe7f_i6UvEdQsVE5yjUN6t7tofoZ6O3AgHNmik2r7IFjgegyWk36BsupwWuAZxk9bV-NzNsYkadktSJFTofw1KTeRv5kQqynLT8xt7Hxnf4gb6l7vm5J368)
+
+
