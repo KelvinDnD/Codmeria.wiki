@@ -11,3 +11,18 @@ Mogelijk dat er ook een grote tempel is die tijdens jaarlijkse events (winter en
 Misschien is het leuk dat de chimera's ook uit de feywild komen en dat chimera island de enige plek is waar van nature openingen tussen de feywild en de material zijn. Het lijkt me dan interessant dat de humanity/intelligentie van chimera's verbonden is aan de feywild en als zij te ver weg gaan meer feral worden. Hierdoor zijn er maar weinig die van het eiland afgaan en de gene die dat doen zullen iets van een heirloom of gedenkenis mee moeten nemen om zichzelf te herinneren aan de feywild om niet feral te worden.
 
 Als de party iemand heeft met kennis van de feywild is een feral chimera ook een interessant monster dat te redden valt als je weet hoe.
+
+# Dragonborn
+
+Mongolian als taal? 
+
+* Black -> Khar (хар)
+* Blue -> Khökh (хөх)
+* Brass -> Guuli (гууль)
+* Bronze -> Khürel (хүрэл)
+* Copper -> Zes (зэс)
+* Gold -> Alt (алт), beetje saai misschien "Gold Plated" -> Altaar bürsen -> Altabürs (ofzo iets)
+* Green -> Nogoon (ногоон)
+* Red -> Ulaan (улаан)
+* Silver -> Möngö (мөнгө)
+* White -> Tsagaan (цагаан)
