@@ -26,3 +26,4 @@ Mongolian als taal?
 * Red -> Ulaan (улаан)
 * Silver -> Möngö (мөнгө)
 * White -> Tsagaan (цагаан)
+
