@@ -26,6 +26,12 @@ Hot desert orcs.
 
 ???
 
+# Religion
+
+Thandu/Garama
+
+Minority Snake Cult.
+
 
 # History
 
