@@ -1,24 +1,25 @@
 # Subraces
 
-## Black - Mavrisménos (black/tired)
+## Black - Khar (хар)
 
-## Blue - Galanós (blue)
+## Blue - Khökh (хөх)
 
-## Brass - Oreíchalkos (brass)
+## Brass - Guuli (гууль)
 
-## Bronze - Broúntzos (bronze)
+## Bronze - Khürel (хүрэл)
 
-## Copper - Chálkinos (copper adjective)
+## Copper - Zes (зэс)
 
-## Gold - Chrysafénios (golden)
+## Gold - Altabürs
 
-## Green - Prásinos (green)
+## Green - Nogoon (ногоон)
 
-## Red - Erythrós (red)
+## Red - Ulaan (улаан)
 
-## Silver - Árgyros (silver)
+## Silver - Möngö (мөнгө)
 
-## White - Psychrós (frigid)
+## White - Tsagaan (цагаан)
+
 
 # Notes
 
