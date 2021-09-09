@@ -8,7 +8,7 @@
 
 ## Bronze - Khürel (хүрэл)
 
-## Copper - Zes (зэс)
+## Copper - Jürj (жүрж), orange
 
 ## Gold - Altabürs
 
