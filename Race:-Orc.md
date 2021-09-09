@@ -34,4 +34,7 @@ Hot desert orcs.
 ## Gulama Yuddha
 The Slave War
 
+## The great flood
+Through a great sacrifice of Dwarven blood, the Orcs summoned a rainstorm that lasted for a fortnight, which drowned the Dwarves in water, and expelled them from their homeland. This however was not done by the Orcish gods to which they prayed, but rather to a Copper Dragon. 
+
 ## The Thandu - Garama Split
