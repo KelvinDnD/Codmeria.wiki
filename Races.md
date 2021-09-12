@@ -35,7 +35,7 @@ This is a collector page for all D&D races
 * Hobgoblin
 
 **Giants**
-* Goliath (giants)
+* [Goliath](https://github.com/KelvinDnD/Codmeria/wiki/Race:-Goliath)
 * Firbolg (nature giants)
 
 **Other**
