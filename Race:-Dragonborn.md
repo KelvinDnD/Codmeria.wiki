@@ -1,3 +1,9 @@
+Cultural inspiration: Mongolian, Iron isles & Vikings
+
+# Politics
+
+The Drakhan (leader of the dragonborn), is chosen at a meeting of all dragonborn colours.
+
 # Subraces
 
 ## Black - Khar (хар)
