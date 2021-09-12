@@ -14,6 +14,9 @@ Language inspiration : Hausa
 
 ## Shogun/Isle Dwarf
 
+Language inspiration : Arabic
+
+
 ## Other Dwarf
 
 # History
