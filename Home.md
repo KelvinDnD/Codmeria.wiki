@@ -6,6 +6,6 @@ Welcome to the Codmeria wiki!
 * ## [Places](https://github.com/KelvinDnD/Codmeria/wiki/Places)
 * ## [Gods](https://github.com/KelvinDnD/Codmeria/wiki/Gods)
 * ## [Creatures](https://github.com/KelvinDnD/Codmeria/wiki/Creatures)
-* [History](https://github.com/KelvinDnD/Codmeria/wiki/History)
+* ## [History](https://github.com/KelvinDnD/Codmeria/wiki/History)
 
 
