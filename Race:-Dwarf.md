@@ -12,6 +12,9 @@ Language inspiration : Hausa
 
 ### East-Yabari
 
+### Religion
+The Yabari Dwarves still cling to the old belief in the Deep One. An ancient who is supposed to live in the core of the Earth.
+
 ## Shogun/Isle Dwarf
 
 Language inspiration : Arabic
