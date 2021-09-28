@@ -1,5 +1,10 @@
 Welcome to the Codmeria wiki!
 
+<details>
+<summary> Test block </summary>
+Dit is een test block die collapsible is
+</details>
+
 # Table of Contents
 * ## [Concepts](https://github.com/KelvinDnD/Codmeria/wiki/_Concepts)
 * ## [Races](https://github.com/KelvinDnD/Codmeria/wiki/Races)
