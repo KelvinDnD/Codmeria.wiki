@@ -28,7 +28,11 @@ Mongolian als taal?
 * White -> Tsagaan (цагаан)
 
 # Human anti undead civ
+
  inspo slavic totems, with wide open mouths for a burning oil feeding system. 
 ![](https://i.pinimg.com/originals/74/dc/e7/74dce77a87f27fd6a13e42e91bc3f02a.jpg)
 
+# The runic guard
+
+De Drakhán heeft een elite guard van dwergen (soort van varangian guard), als deel van de terugbetaling voor het redden van de dwergen. Afhankelijk van waar we met de lore van de noordelijke dwergen heen willen zouden dit bijvoorbeeld runecarvers, slayers of samurai-esque wariors kunnen zijn. Aangezien dragonborn in veel kleuren en smaken komen is het misschien ook handig als zijn persoonlijke guard geen dragonborn zijn?
 
