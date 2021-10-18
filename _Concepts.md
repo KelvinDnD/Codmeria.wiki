@@ -36,3 +36,6 @@ Mongolian als taal?
 
 De Drakhán heeft een elite guard van dwergen (soort van varangian guard), als deel van de terugbetaling voor het redden van de dwergen. Afhankelijk van waar we met de lore van de noordelijke dwergen heen willen zouden dit bijvoorbeeld runecarvers, slayers of samurai-esque wariors kunnen zijn. Aangezien dragonborn in veel kleuren en smaken komen is het misschien ook handig als zijn persoonlijke guard geen dragonborn zijn?
 
+Politiek gezien is dit een 'inversion' van de relatie tussen de Kievan Rus en het Byzantijnse rijk waar dit op gebaseerd is. Waarbij de meer civilized people een guard stuurt naar de meer 'barbaric' folk. Willen we dit pad verder uitwerken? Als in, onderzoek doen naar Kievan-Byzantine relaties en daar meer uit destileren?
+
+
