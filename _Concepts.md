@@ -38,4 +38,5 @@ De Drakhán heeft een elite guard van dwergen (soort van varangian guard), als d
 
 Politiek gezien is dit een 'inversion' van de relatie tussen de Kievan Rus en het Byzantijnse rijk waar dit op gebaseerd is. Waarbij de meer civilized people een guard stuurt naar de meer 'barbaric' folk. Willen we dit pad verder uitwerken? Als in, onderzoek doen naar Kievan-Byzantine relaties en daar meer uit destileren?
 
-
+# Kassarana Warforged 
+Terracotta boys who upgraded themselves
