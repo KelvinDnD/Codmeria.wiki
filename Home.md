@@ -7,10 +7,11 @@ Dit is een test block die collapsible is
 
 # Table of Contents
 * ## [Concepts](https://github.com/KelvinDnD/Codmeria/wiki/_Concepts)
-* ## [Races](https://github.com/KelvinDnD/Codmeria/wiki/Races)
-* ## [Places](https://github.com/KelvinDnD/Codmeria/wiki/Places)
-* ## [Gods](https://github.com/KelvinDnD/Codmeria/wiki/Gods)
 * ## [Creatures](https://github.com/KelvinDnD/Codmeria/wiki/Creatures)
+* ## [Gods](https://github.com/KelvinDnD/Codmeria/wiki/Gods)
 * ## [History](https://github.com/KelvinDnD/Codmeria/wiki/History)
+* ## [Places](https://github.com/KelvinDnD/Codmeria/wiki/Places)
+* ## [Races](https://github.com/KelvinDnD/Codmeria/wiki/Races)
+* ## [Systems](https://github.com/KelvinDnD/Codmeria/wiki/Systems)
 
 
