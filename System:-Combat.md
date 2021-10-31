@@ -21,11 +21,14 @@ What follows is a list of example legendary actions to draw from when creating n
 <details>
 <summary> Uncommon actions (level 3 - 5?) </summary>
 
+> **Attack and grapple**  
+> The creature makes 1 basic attack to a target that is within melee range, if it hits the target is also grappled.
+
+> **Attack and shove**  
+> The creature makes 1 basic attack to a target that is within melee range, if it hits the target is also shoved _x_ feet away.
+
 > **Disengage and move**  
 > The creature does the disengage action and move's up to its movement speed.
-
-> **Attack and grapple**
-> The creature makes 1 basic attack to a target that is within melee range, if it hits the target is also grappled.
 
 > **Move and attack**  
 > The creature moves up to (half) its movement speed and makes 1 attack on a target within range.
