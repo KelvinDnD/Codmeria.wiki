@@ -2,7 +2,7 @@
 
 **Description** (from roll20): A legendary creature can take a certain number of Special actions, called legendary actions, outside its turn. Only one legendary action option can be used at a time and only at the end of another creature’s turn. A creature regains its spent legendary Actions at the start of its turn. It can forgo using them, and it can’t use them while Incapacitated or otherwise unable to take Actions. If surprised, it can’t use them until after its first turn in the Combat.
 
-What follows is a list of example legendary actions to draw from when creating new monsters. Note that monsters can have multiple legendary action points to spend per round, and actions can cost more that one point.
+What follows is a list of example legendary actions to draw from when creating new monsters. Note that monsters can have multiple legendary action points to spend per round, and actions can cost more than one point.
 
 <details>
 <summary> Common actions (level 1 - 3?)</summary>
