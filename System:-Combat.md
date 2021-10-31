@@ -5,7 +5,7 @@
 What follows is a list of example legendary actions to draw from when creating new monsters.
 
 <details>
-<summary> Common actions </summary>
+<summary> Common actions (level 1 - 3?)</summary>
 
 > **Basic attack**  
 > The creature makes 1 basic attack to a target that is within range (either melee or ranged if capable).
@@ -19,7 +19,7 @@ What follows is a list of example legendary actions to draw from when creating n
 </details>
 
 <details>
-<summary> Uncommon actions </summary>
+<summary> Uncommon actions (level 3 - 5?) </summary>
 
 > **Disengage and move**  
 > The creature does the disengage action and move's up to its movement speed.
