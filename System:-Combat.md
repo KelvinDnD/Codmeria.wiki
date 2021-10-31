@@ -7,12 +7,12 @@ What follows is a list of example legendary actions to draw from when creating n
 <details>
 <summary> Common actions </summary>
 
-<details>
+*<details>
 <summary> Basic attack </summary>
 The creature makes 1 basic attack to a target that is within range (either melee or ranged if capable)
 </details>
 
-<details>
+*<details>
 <summary> Shove attack </summary>
 The creature attempts a shove attack on 1 target in range (shove: contested athletics/acrobatics check or be push 5 ft away or knocked prone)
 </details>
