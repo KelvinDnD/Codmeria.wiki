@@ -45,3 +45,6 @@ Terracotta boys who upgraded themselves
 # Halflings
 
 Het idee was dat halflings salpeter hadden gevonden en aangevallen werden door Yuan-ti. Mijn idee zou zijn dat halflings er al heel lang woonde maar niet echt opvielen, aangezien hun huizen in de omgeving opgaan. Dit veranderde echter toen ze vuurwerk hadden uitgevonden en dit afschoten bij 1 van hun feesten. Dit zou van ver te zien zijn waardoor dwergen schippers en de yuan-ti het opvielen. De yuan-ti zijn voornamelijk aggeresief naar ze omdat yuan-ti van nature resistent zijn tegen magie, maar dit vuurwerk niet magisch is (en dus gevaarlijker voor hun). Het lijkt me dat de dwergen factie daar ook niet zo groot is maar dat ze samen met de halflings dit vuurwerk gewapeniseerd hebben en dat zeer effectief is tegen de yuan-ti.
+
+# Western Continent 
+Door het extreem nou volgen van de huidige situatie in Oekraine kreeg ik een idee. De dynamiek van de NAVO vs Rusland overnemen op een politieke schaal. Een giant empire tegen een coalitie van verschillende staten met politieke drama van dien. 
